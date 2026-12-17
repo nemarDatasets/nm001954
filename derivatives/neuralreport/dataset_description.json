@@ -1,0 +1,5 @@
+{
+  "Name": "NeuralReport QC: L-FAME: Longitudinal Focused Attention Meditation EEG Benchmark",
+  "BIDSVersion": "1.8.0",
+  "DatasetType": "derivative"
+}

@@ -1,0 +1,984 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataBiases": "cr:dataBiases",
+    "dataCollection": "cr:dataCollection",
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": "cr:examples",
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "personalSensitiveInformation": "cr:personalSensitiveInformation",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0"
+  ],
+  "@id": "https://huggingface.co/datasets/L-FAME-Dataset-Benchmark/L-FAME",
+  "name": "L-FAME_Meditation_EEG_Benchmark",
+  "description": "Full title: L-FAME: Longitudinal Focused Attention Meditation EEG Dataset and Benchmark (NeurIPS 2026, Evaluations & Datasets Track). A longitudinal, multi-session electroencephalography (EEG) dataset for benchmarking brain-computer interface (BCI) and machine learning models on meditation-related neural signals. Data were collected from 74 participants across three meditation training groups at Michigan State University: Hare Krishna mantra (HK), SA-TA-NA-MA mantra (SA), and Breath Focus (BF). Each participant underwent a pre-training baseline EEG session (ses-premedita); 44 of 74 participants also completed a post-training follow-up session (ses-posmedita) after 6 weeks of guided practice. Each session includes five continuous EEG segments recorded sequentially: resting state eyes-open (restOE, 120 s), resting state eyes-closed block 1 (restCE01, 240 s), active meditation (Medita, 480 s), resting state eyes-closed block 2 (restCE02, 240 s), and silent/sustained meditation (slMedita, 480 s). Recordings were acquired at 250 Hz with a 64-channel mBrainTrain Smarting PRO X amplifier and an EASYCAP cap (extended 10-10 layout, reference FCz, ground Fpz; 60 Hz power line). The dataset is released in BIDS-EEG 1.9.0 format. Derivatives include EEGLAB-preprocessed data (Zapline, 1 Hz high-pass filter, Artifact Subspace Reconstruction, ICA) and ML-ready NumPy float32 arrays. Per-participant psychometric questionnaires (PSS, FFMQ-SF, MAIA-2) collected at both timepoints are provided in questionnaire_summary.xlsx. Three benchmark classification tasks are defined: Task 1 -- within-session meditation detection (resting state vs. silent meditation); Task 2 -- inter-subject meditation style classification (HK vs. SA vs. BF); Task 3 -- cross-session neural adaptation from pre- to post-training via zero-shot or few-shot generalization. Note: raw BIDS subject folders use 2-digit zero-padded IDs (sub-01 through sub-74); derivative folders use 3-digit IDs (sub-001 through sub-074).",
+  "url": "https://huggingface.co/datasets/L-FAME-Dataset-Benchmark/L-FAME",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "version": "2.1.0",
+  "datePublished": "2026",
+  "dateModified": "2026-11-07",
+  "inLanguage": "en",
+  "citeAs": "@misc{li2026lfamelongitudinalfocusedattention,\n  title={L-FAME: Longitudinal Focused Attention Meditation EEG Dataset and Benchmark},\n  author={Angqi Li and Ab Basit Rafi Syed and Hamzeh Alzweri and Taosheng Liu and Barry H. Cohen and Saiprasad Ravishankar},\n  year={2026},\n  eprint={2605.22893},\n  archivePrefix={arXiv},\n  primaryClass={eess.SP},\n  note={Accepted at NeurIPS 2026, Evaluations and Datasets Track},\n  url={https://arxiv.org/abs/2605.22893}\n}",
+  "isAccessibleForFree": true,
+  "keywords": [
+    "EEG",
+    "meditation",
+    "longitudinal study",
+    "resting state",
+    "brain-computer interface",
+    "BIDS-EEG",
+    "machine learning benchmark",
+    "neurophysiology",
+    "meditation classification",
+    "cross-session adaptation",
+    "few-shot learning",
+    "zero-shot learning"
+  ],
+  "creator": [
+    {
+      "@type": "sc:Person",
+      "name": "Angqi Li"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Ab Basit Rafi Syed"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Hamzeh Alzweri"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Taosheng Liu"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Barry H. Cohen"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Saiprasad Ravishankar"
+    }
+  ],
+  "publisher": {
+    "@type": "sc:Organization",
+    "name": "L-FAME-Dataset-Benchmark",
+    "url": "https://huggingface.co/L-FAME-Dataset-Benchmark"
+  },
+  "sc:ethicsApproval": "Approved by the Institutional Review Board (IRB) of Michigan State University. All participants provided written informed consent prior to data collection.",
+  "prov:wasGeneratedBy": "Data generation was conducted via a longitudinal human-subject experiment spanning 6 weeks. Continuous EEG was recorded using a 64-channel mBrainTrain Smarting PRO X amplifier with an EASYCAP cap in a controlled laboratory environment. Participants underwent a structured protocol comprising resting-state and active meditation blocks. The study and data collection were designed and managed by researchers at Michigan State University under an IRB-approved protocol.",
+  "prov:wasDerivedFrom": "Not derived from any pre-existing dataset: L-FAME is original primary data recorded by the authors at Michigan State University. The raw BIDS layer was converted from the original lab recordings; all derivatives (derivatives/eeglab_preproc, derivatives/ml_preproc_data, derivatives/ml_continuous_tensors) are derived from this raw BIDS layer.",
+  "rai:dataUseCases": "This dataset is intended for benchmarking machine learning algorithms and brain-computer interface (BCI) pipelines on continuous EEG signals. Specific use cases include: (1) within-session cognitive state decoding (resting vs. meditation); (2) inter-subject classification of distinct meditation styles; and (3) zero-shot or few-shot cross-session adaptation to evaluate model robustness over longitudinal training. It is also suitable for developing novel EEG signal processing techniques, artifact handling, and self-supervised representation learning on neurophysiological time-series data.",
+  "rai:dataSocialImpact": "Positive impacts include advancing the scientific understanding of meditation's neural correlates and promoting the development of robust BCI applications for mental wellness. Potential negative impacts could arise if the dataset is misused to make unfounded clinical or diagnostic claims regarding mental health, or if models trained on this specific demographic (college students) are deployed in commercial wellness applications without bias mitigation, potentially marginalizing unrepresented demographic groups.",
+  "rai:hasSyntheticData": false,
+  "rai:dataCollection": "EEG data were acquired using a 64-channel mBrainTrain Smarting PRO X amplifier at 250 Hz with an EASYCAP cap (extended 10-10 layout, reference FCz, ground Fpz). Recordings took place in a controlled laboratory environment at Michigan State University (60 Hz power-line frequency). Each session lasted approximately 32 minutes and comprised five sequential task segments in fixed order: restOE (120 s), restCE01 (240 s), Medita (480 s), restCE02 (240 s), slMedita (480 s). Participants were randomly assigned to one of three meditation training groups -- Hare Krishna mantra (HK), SA-TA-NA-MA mantra (SA), or Breath Focus (BF) -- and practiced their assigned technique daily for 6 weeks between the pre- and post-training recording sessions. Session completion status is recorded per participant in participants.tsv.",
+  "rai:dataPreprocessingProtocol": "Raw BrainVision files (.vhdr/.vmrk/.eeg) were preprocessed using a custom EEGLAB pipeline (v1.0): (1) Zapline-plus for 60 Hz power-line noise removal; (2) 1 Hz zero-phase high-pass FIR filter; (3) Artifact Subspace Reconstruction (ASR, burst_crit=20) for transient large-amplitude artifact rejection; (4) Infomax ICA followed by ICLabel-based automatic removal of eye-movement and muscle artifact components. Pre-ICA intermediate files are stored as *_preproc_preica.set/.fdt in derivatives/eeglab_preproc; fully cleaned post-ICA files are stored as *_preproc_icrm.set. Task epochs were then extracted per segment and exported as float32 NumPy arrays (.npy, shape: channels x timepoints) in derivatives/ml_preproc_data. During ML training, per-channel z-score normalization is applied at runtime by the EEGLongitudinalDataset API.",
+  "rai:dataAnnotationProtocol": "Task onsets were marked by the experimenter with keyboard markers (mbtStreamer LSL stream) after giving each instruction; durations are the block lengths prescribed by the protocol. Five trial_type values are defined: restOE (resting eyes-open, event code 4, 120 s), restCE01 (resting eyes-closed block 1, event code 2, 240 s), Medita (active meditation, event code 1, 480 s), restCE02 (resting eyes-closed block 2, event code 3, 240 s), slMedita (silent/sustained meditation, event code 5, 480 s). Onset times (seconds), durations (seconds), sample indices, and trial_type labels are stored in per-session BIDS events.tsv sidecar files.",
+  "rai:dataLimitations": "EVALUATIVE CLAIMS & ASSUMPTIONS: This dataset is specifically designed to shape and support evaluative claims regarding the longitudinal robustness and cross-session generalization of deep learning architectures on EEG signals. Evaluative claims derived from this data assume that the applied standard ICA cleaning yields a comparable physiological baseline across the pre- and post-meditation sessions. LIMITATIONS CONSTRAINING THESE CLAIMS: (1) Single-site, university cohort: All 74 participants were recruited at Michigan State University (USA). The cohort skews toward young, college-educated, North American adults (age range 18-33 years), limiting generalizability to clinical populations, older adults, or meditators from different cultural backgrounds. (2) Longitudinal attrition: Approximately 41% of participants (30/74) did not complete the post-training session. (3) Residual EEG artifacts. (4) No crossover design. (5) Absent auxiliary measures. (6) Fixed recording environment. (7) Not for clinical or diagnostic use.",
+  "rai:dataBiases": "(1) Recruitment selection bias: Participants were self-selected volunteers recruited via campus announcements at a single North American research university. (2) Sex imbalance: Approximately 62% of participants (46/74) are female. (3) Handedness homogeneity: Approximately 93% of participants are right-handed. (4) Age concentration: The cohort is heavily concentrated in the 18-28 year range. (5) Group size imbalance. (6) Label quality: Self-reported compliance is the sole quality indicator for the 6-week training period. (7) Cultural familiarity bias.",
+  "rai:personalSensitiveInformation": "This dataset contains human neurophysiological signals (64-channel continuous EEG) which are inherently sensitive biological data. The following demographic and behavioral attributes are stored in participants.tsv and must be treated with discretion: (1) age in years (range 18-33); (2) biological sex (Female/Male); (3) handedness; (4) meditation group assignment. De-identification measures applied prior to release: all participant names, contact details, and institutional identifiers have been replaced with pseudonymous codes sub-01 through sub-74. Data collection was conducted under Michigan State University IRB oversight with written informed consent.",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "bids-root",
+      "name": "bids-root",
+      "description": "The Hugging Face git repository hosting the raw BIDS and ML-ready derivatives.",
+      "contentUrl": "https://huggingface.co/datasets/L-FAME-Dataset-Benchmark/L-FAME",
+      "encodingFormat": "git+https",
+      "sha256": "https://github.com/mlcommons/croissant/issues/80"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "dataset-description",
+      "name": "dataset_description.json",
+      "description": "BIDS top-level dataset description.",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "contentUrl": "dataset_description.json",
+      "encodingFormat": "application/json"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "participants-tsv",
+      "name": "participants.tsv",
+      "description": "Tab-separated table of participant-level metadata.",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "contentUrl": "participants.tsv",
+      "encodingFormat": "text/tab-separated-values"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "participants-json",
+      "name": "participants.json",
+      "description": "BIDS JSON sidecar for participants.tsv.",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "contentUrl": "participants.json",
+      "encodingFormat": "application/json"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "questionnaire-xlsx",
+      "name": "questionnaire_summary.xlsx",
+      "description": "Per-participant psychometric questionnaire data with three sheets (PSS, FFMQ, MAIA-2); one row per participant x session with the assigned meditation technique, item-level responses, and pre-computed totals / subscale scores.",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "contentUrl": "questionnaire_summary.xlsx",
+      "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "raw-eeg-vhdr",
+      "name": "raw-eeg-brainvision-headers",
+      "description": "BrainVision header files (.vhdr) for each raw EEG recording.",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "encodingFormat": "text/plain",
+      "includes": "sub-*/ses-*/eeg/*.vhdr"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "raw-eeg-vmrk",
+      "name": "raw-eeg-brainvision-markers",
+      "description": "BrainVision marker files (.vmrk).",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "encodingFormat": "text/plain",
+      "includes": "sub-*/ses-*/eeg/*.vmrk"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "raw-eeg-bin",
+      "name": "raw-eeg-brainvision-binary",
+      "description": "BrainVision binary signal files (.eeg).",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "encodingFormat": "application/octet-stream",
+      "includes": "sub-*/ses-*/eeg/*.eeg"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "eeg-json-sidecars",
+      "name": "eeg-json-sidecars",
+      "description": "BIDS _eeg.json sidecar files per session.",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "encodingFormat": "application/json",
+      "includes": "sub-*/ses-*/eeg/*_eeg.json"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "channels-tsv",
+      "name": "channels-tsv",
+      "description": "BIDS _channels.tsv files.",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "encodingFormat": "text/tab-separated-values",
+      "includes": "sub-*/ses-*/eeg/*_channels.tsv"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "events-tsv",
+      "name": "events-tsv",
+      "description": "BIDS _events.tsv files per session.",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "encodingFormat": "text/tab-separated-values",
+      "includes": "sub-*/ses-*/eeg/*_events.tsv"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "events-json",
+      "name": "events-json",
+      "description": "BIDS _events.json sidecars describing the events.tsv columns and trial_type levels.",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "encodingFormat": "application/json",
+      "includes": "sub-*/ses-*/eeg/*_events.json"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "electrode-tsv",
+      "name": "electrode-tsv",
+      "description": "BIDS _electrodes.tsv files.",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "encodingFormat": "text/tab-separated-values",
+      "includes": "sub-*/ses-*/eeg/*_electrodes.tsv"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "coordsystem-json",
+      "name": "coordsystem-json",
+      "description": "BIDS _coordsystem.json files.",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "encodingFormat": "application/json",
+      "includes": "sub-*/ses-*/eeg/*_coordsystem.json"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "scans-tsv",
+      "name": "scans-tsv",
+      "description": "BIDS per-session _scans.tsv files.",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "encodingFormat": "text/tab-separated-values",
+      "includes": "sub-*/ses-*/*_scans.tsv"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "eeglab-preproc-description",
+      "name": "eeglab-preproc-dataset-description",
+      "description": "BIDS derivative dataset_description.json.",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "contentUrl": "derivatives/eeglab_preproc/dataset_description.json",
+      "encodingFormat": "application/json"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "eeglab-preica-set",
+      "name": "eeglab-preica-set",
+      "description": "EEGLAB .set files (pre-ICA stage).",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "encodingFormat": "application/octet-stream",
+      "includes": "derivatives/eeglab_preproc/**/*_preproc_preica.set"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "eeglab-preica-fdt",
+      "name": "eeglab-preica-fdt",
+      "description": "EEGLAB .fdt binary data files (pre-ICA stage), present for recordings whose EEGLAB data are stored separately from the .set header.",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "encodingFormat": "application/octet-stream",
+      "includes": "derivatives/eeglab_preproc/**/*_preproc_preica.fdt"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "eeglab-icrm-set",
+      "name": "eeglab-icrm-set",
+      "description": "EEGLAB .set files (post-ICA stage).",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "encodingFormat": "application/octet-stream",
+      "includes": "derivatives/eeglab_preproc/**/*_preproc_icrm.set"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "ml-numpy-arrays",
+      "name": "ml-numpy-arrays",
+      "description": "ML-ready preprocessed EEG data as NumPy float32 arrays.",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "encodingFormat": "application/x-npy",
+      "includes": "derivatives/ml_preproc_data/**/*_eeg_preproc.npy"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "asr-summary-csv",
+      "name": "preprocessing_asr_summary.csv",
+      "description": "Per-file preprocessing QC summary (one row per ML-ready NumPy array): ASR-removed channels, window rejection / interpolation rates, and mean variance reduction.",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "contentUrl": "derivatives/ml_preproc_data/preprocessing_asr_summary.csv",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "ml-continuous-tensors",
+      "name": "ml-continuous-tensors",
+      "description": "ICA-cleaned continuous task-segment tensors (float32 NumPy arrays, channels x timepoints), one per subject x session x task segment.",
+      "containedIn": {
+        "@id": "bids-root"
+      },
+      "encodingFormat": "application/x-npy",
+      "includes": "derivatives/ml_continuous_tensors/**/*_continuous.npy"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "participants",
+      "name": "participants",
+      "description": "One record per participant (n=74).",
+      "key": {
+        "@id": "participants/participant_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "participants/participant_id",
+          "name": "participant_id",
+          "description": "Pseudonymous BIDS participant identifier.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "participants-tsv"
+            },
+            "extract": {
+              "column": "participant_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "participants/group",
+          "name": "group",
+          "description": "Randomly assigned meditation training group.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "participants-tsv"
+            },
+            "extract": {
+              "column": "group"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "participants/pre_test",
+          "name": "pre_test",
+          "description": "Completion status of the pre-training baseline EEG session.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "participants-tsv"
+            },
+            "extract": {
+              "column": "pre_test"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "participants/post_test",
+          "name": "post_test",
+          "description": "Completion status of the post-training follow-up EEG session.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "participants-tsv"
+            },
+            "extract": {
+              "column": "post_test"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "participants/age",
+          "name": "age",
+          "description": "Participant age in whole years at time of enrollment.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "participants-tsv"
+            },
+            "extract": {
+              "column": "age"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "participants/sex",
+          "name": "sex",
+          "description": "Biological sex of the participant.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "participants-tsv"
+            },
+            "extract": {
+              "column": "sex"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "participants/hand",
+          "name": "hand",
+          "description": "Dominant handedness.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "participants-tsv"
+            },
+            "extract": {
+              "column": "hand"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "eeg-session-parameters",
+      "name": "eeg-session-parameters",
+      "description": "One record per BIDS _eeg.json sidecar.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "eeg-session-parameters/subject_id",
+          "name": "subject_id",
+          "description": "BIDS subject identifier extracted from the sidecar filename.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "eeg-json-sidecars"
+            },
+            "extract": {
+              "fileProperty": "filename"
+            },
+            "transform": {
+              "regex": "(sub-\\d+)_ses-.*\\.json"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "eeg-session-parameters/session",
+          "name": "session",
+          "description": "BIDS session label.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "eeg-json-sidecars"
+            },
+            "extract": {
+              "fileProperty": "filename"
+            },
+            "transform": {
+              "regex": "sub-\\d+_(ses-[^_]+)_.*\\.json"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "eeg-session-parameters/task_name",
+          "name": "task_name",
+          "description": "BIDS TaskName from sidecar JSON.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "eeg-json-sidecars"
+            },
+            "extract": {
+              "jsonPath": "$.TaskName"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "eeg-session-parameters/sampling_frequency",
+          "name": "sampling_frequency",
+          "description": "EEG sampling rate in Hz.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileSet": {
+              "@id": "eeg-json-sidecars"
+            },
+            "extract": {
+              "jsonPath": "$.SamplingFrequency"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "eeg-session-parameters/eeg_channel_count",
+          "name": "eeg_channel_count",
+          "description": "Number of EEG signal channels.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileSet": {
+              "@id": "eeg-json-sidecars"
+            },
+            "extract": {
+              "jsonPath": "$.EEGChannelCount"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "eeg-session-parameters/recording_duration",
+          "name": "recording_duration",
+          "description": "Total continuous recording duration in seconds.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileSet": {
+              "@id": "eeg-json-sidecars"
+            },
+            "extract": {
+              "jsonPath": "$.RecordingDuration"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "eeg-session-parameters/power_line_frequency",
+          "name": "power_line_frequency",
+          "description": "Power-line frequency in Hz.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileSet": {
+              "@id": "eeg-json-sidecars"
+            },
+            "extract": {
+              "jsonPath": "$.PowerLineFrequency"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "eeg-session-parameters/manufacturer",
+          "name": "manufacturer",
+          "description": "EEG hardware manufacturer.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "eeg-json-sidecars"
+            },
+            "extract": {
+              "jsonPath": "$.Manufacturer"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "session-events",
+      "name": "session-events",
+      "description": "One record per task-segment event.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "session-events/subject_id",
+          "name": "subject_id",
+          "description": "BIDS subject identifier.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "events-tsv"
+            },
+            "extract": {
+              "fileProperty": "filename"
+            },
+            "transform": {
+              "regex": "(sub-\\d+)_ses-.*\\.tsv"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "session-events/session",
+          "name": "session",
+          "description": "BIDS session label.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "events-tsv"
+            },
+            "extract": {
+              "fileProperty": "filename"
+            },
+            "transform": {
+              "regex": "sub-\\d+_(ses-[^_]+)_.*\\.tsv"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "session-events/onset",
+          "name": "onset",
+          "description": "Event onset time in seconds.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileSet": {
+              "@id": "events-tsv"
+            },
+            "extract": {
+              "column": "onset"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "session-events/duration",
+          "name": "duration",
+          "description": "Duration of the task segment in seconds.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileSet": {
+              "@id": "events-tsv"
+            },
+            "extract": {
+              "column": "duration"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "session-events/trial_type",
+          "name": "trial_type",
+          "description": "Task segment identifier.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "events-tsv"
+            },
+            "extract": {
+              "column": "trial_type"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "session-events/value",
+          "name": "value",
+          "description": "Integer event code.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileSet": {
+              "@id": "events-tsv"
+            },
+            "extract": {
+              "column": "value"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "session-events/sample",
+          "name": "sample",
+          "description": "Event onset expressed as sample index.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileSet": {
+              "@id": "events-tsv"
+            },
+            "extract": {
+              "column": "sample"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "ml-file-index",
+      "name": "ml-file-index",
+      "description": "One record per ML-ready NumPy array in derivatives/ml_preproc_data (float32, channels x timepoints), with its ASR preprocessing QC statistics. The array is located at derivatives/ml_preproc_data/<subject_id>/<file_name>_preproc.npy.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "ml-file-index/subject_id",
+          "name": "subject_id",
+          "description": "3-digit zero-padded subject ID.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "asr-summary-csv"
+            },
+            "extract": {
+              "column": "Subject"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ml-file-index/session",
+          "name": "session",
+          "description": "Session label.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "asr-summary-csv"
+            },
+            "extract": {
+              "column": "FileName"
+            },
+            "transform": {
+              "regex": "sub-\\d+_(ses-[^_]+)_.*"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ml-file-index/task_segment",
+          "name": "task_segment",
+          "description": "Task segment name.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "asr-summary-csv"
+            },
+            "extract": {
+              "column": "FileName"
+            },
+            "transform": {
+              "regex": ".*_task-([^_]+)_eeg"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ml-file-index/file_name",
+          "name": "file_name",
+          "description": "File stem; append _preproc.npy to obtain the array filename.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "asr-summary-csv"
+            },
+            "extract": {
+              "column": "FileName"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ml-file-index/num_removed_channels",
+          "name": "num_removed_channels",
+          "description": "Number of channels removed/interpolated by ASR channel cleaning.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "asr-summary-csv"
+            },
+            "extract": {
+              "column": "Num_Removed_Channels"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ml-file-index/removed_channel_names",
+          "name": "removed_channel_names",
+          "description": "Semicolon-separated names of the removed channels.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "asr-summary-csv"
+            },
+            "extract": {
+              "column": "Removed_Channel_Names"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ml-file-index/window_rejection_rate",
+          "name": "window_rejection_rate",
+          "description": "Fraction of windows rejected.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "asr-summary-csv"
+            },
+            "extract": {
+              "column": "Window_Rejection_Rate"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ml-file-index/window_interpolation_rate",
+          "name": "window_interpolation_rate",
+          "description": "Fraction of windows reconstructed by ASR.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "asr-summary-csv"
+            },
+            "extract": {
+              "column": "Window_Interpolation_Rate"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ml-file-index/mean_variance_reduction_db",
+          "name": "mean_variance_reduction_db",
+          "description": "Mean variance reduction after cleaning (dB).",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "asr-summary-csv"
+            },
+            "extract": {
+              "column": "Mean_Variance_Reduction_dB"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "benchmark-tasks",
+      "name": "benchmark-tasks",
+      "description": "Inline reference table for the three EEG classification benchmark tasks.",
+      "data": [
+        {
+          "benchmark-tasks/task_id": 1,
+          "benchmark-tasks/task_name": "Cognitive_State_Decoding",
+          "benchmark-tasks/description": "Cognitive state decoding (Rest vs. Focused Attention) within a single pre-training session.",
+          "benchmark-tasks/input_session": "ses-premedita only",
+          "benchmark-tasks/input_segments": "restCE01 (label 0), slMedita (label 1)",
+          "benchmark-tasks/num_classes": 2,
+          "benchmark-tasks/group_filter_applicable": true,
+          "benchmark-tasks/supported_cv_strategies": "loso, inter, intra-chrono, intra-block"
+        },
+        {
+          "benchmark-tasks/task_id": 2,
+          "benchmark-tasks/task_name": "Fine_Grained_Technique_Classification",
+          "benchmark-tasks/description": "Fine-grained technique classification and longitudinal tracking (3-class inter-subject classification).",
+          "benchmark-tasks/input_session": "ses-premedita or ses-posmedita",
+          "benchmark-tasks/input_segments": "slMedita and/or Medita (label 0=HK, 1=SA, 2=BF)",
+          "benchmark-tasks/num_classes": 3,
+          "benchmark-tasks/group_filter_applicable": false,
+          "benchmark-tasks/supported_cv_strategies": "loso, inter"
+        },
+        {
+          "benchmark-tasks/task_id": 3,
+          "benchmark-tasks/task_name": "Cross_Session_Generalization",
+          "benchmark-tasks/description": "Cross-session generalization and domain adaptation on longitudinal data.",
+          "benchmark-tasks/input_session": "ses-posmedita (test); ses-premedita (source)",
+          "benchmark-tasks/input_segments": "restCE01 (label 0), slMedita (label 1)",
+          "benchmark-tasks/num_classes": 2,
+          "benchmark-tasks/group_filter_applicable": true,
+          "benchmark-tasks/supported_cv_strategies": "intra-zero, intra-N-shot"
+        }
+      ],
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "benchmark-tasks/task_id",
+          "name": "task_id",
+          "description": "Integer task identifier.",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "benchmark-tasks/task_name",
+          "name": "task_name",
+          "description": "Slug-safe name of the benchmark task.",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "benchmark-tasks/description",
+          "name": "description",
+          "description": "Description of the classification objective.",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "benchmark-tasks/input_session",
+          "name": "input_session",
+          "description": "BIDS session supplying input data.",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "benchmark-tasks/input_segments",
+          "name": "input_segments",
+          "description": "Task segments used as inputs.",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "benchmark-tasks/num_classes",
+          "name": "num_classes",
+          "description": "Number of output classes.",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "benchmark-tasks/group_filter_applicable",
+          "name": "group_filter_applicable",
+          "description": "Whether a meditation group filter may be applied.",
+          "dataType": "sc:Boolean"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "benchmark-tasks/supported_cv_strategies",
+          "name": "supported_cv_strategies",
+          "description": "Cross-validation strategies.",
+          "dataType": "sc:Text"
+        }
+      ]
+    }
+  ]
+}

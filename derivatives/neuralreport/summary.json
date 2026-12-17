@@ -1,0 +1,6 @@
+{
+  "dataset_name": "L-FAME: Longitudinal Focused Attention Meditation EEG Benchmark",
+  "n_subjects": 1,
+  "n_recordings": 1,
+  "recording_hours": 0.5
+}
