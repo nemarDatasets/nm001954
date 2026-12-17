@@ -1,0 +1,63 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Angqi Li": {},
+    "Ab Basit Rafi Syed": {},
+    "Hamzeh Alzweri": {},
+    "Taosheng Liu": {},
+    "Barry H. Cohen": {},
+    "Saiprasad Ravishankar": {}
+  },
+  "title": "L-FAME: Longitudinal Focused Attention Meditation EEG Benchmark",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001954",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001954",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "sizes": [
+    "1.18 GB (102 files)"
+  ],
+  "formats": [
+    ".fdt",
+    ".html",
+    ".json",
+    ".md",
+    ".py",
+    ".set"
+  ],
+  "description": "L-FAME (Longitudinal Focused Attention Meditation EEG) is a longitudinal EEG dataset and benchmark for focused attention meditation. It contains EEG recordings collected across meditation training sessions, supporting research on meditation-related neural changes, resting-state activity, and brain-computer interface applications. The dataset is released in BIDS format (EEGLAB .set/.fdt files). The study was reviewed by the Institutional Review Board of Michigan State University and deemed exempt.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Meditation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
+    },
+    {
+      "term": "focused attention meditation"
+    },
+    {
+      "term": "longitudinal study"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "brain-computer interface"
+    }
+  ],
+  "source_hash": "f0e9e3304cb1f879b55d1cef3ca4cc1ce5519d075f3786d0ab32ee0e92fba09f"
+}
