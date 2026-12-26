@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "L-FAME: Longitudinal Focused Attention Meditation EEG Benchmark",
-  "description": "L-FAME is a longitudinal EEG benchmark of focused attention meditation. It contains raw 64-channel scalp EEG from 74 healthy adults recorded before training, with 44 of them recorded again after six weeks of home practice, for 118 continuous recordings (59.5 hours). Each recording includes eyes-open rest, eyes-closed rest and active and silent meditation blocks. Participants were split across breath-focus, Hare Krishna mantra and SA-TA-NA-MA mantra practice groups.",
+  "description": "L-FAME is a longitudinal EEG benchmark of focused attention meditation. It contains raw 64-channel scalp EEG from 74 healthy adults recorded before and after six weeks of meditation training, with 44 participants returning for the post-training session, for 118 continuous recordings (59.5 hours). Each recording includes eyes-open rest, eyes-closed rest, and active and silent meditation blocks. Participants were assigned to breath focus or one of two mantra practices.",
+  "methods_description": "EEG was recorded with an mBrainTrain Smarting PRO X amplifier and a 64-channel EASYCAP cap at 250 Hz, with reference FCz and ground Fpz. Each session was one continuous recording of five blocks in fixed order: eyes-open rest, eyes-closed mind-wandering rest, meditation, eyes-closed rest, and silent meditation. The experimenter marked block onsets with keyboard markers. Post-training sessions followed six weeks of home practice.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -53,8 +54,12 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
   "sizes": [
-    "13.95 GB (220 files)"
+    "14.42 GB (282 files)"
   ],
   "formats": [
     ".eeg",
@@ -68,10 +73,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "methods_description": "EEG was recorded with an mBrainTrain Smarting PRO X amplifier and a 64-channel EASYCAP cap at 250 Hz, with reference FCz and ground Fpz. Each session was one continuous recording with five blocks in fixed order: eyes-open rest, eyes-closed mind-wandering rest, meditation, eyes-closed rest and silent meditation. The experimenter marked each block onset with a keyboard marker. Electrode positions are template positions (standard_1005).",
-  "source_hash": "4ac72055f2d91101f94825d1d11fdd1f79ef6aa67b5e12d63f94f78680933d74"
+  "source_hash": "16dd3ad48f21d20ee7e707f83ed8682f1c107d9866aedd40f6c37c156177c857"
 }
