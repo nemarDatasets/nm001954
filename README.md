@@ -55,7 +55,7 @@ The experimenter marked each block onset with a keyboard marker after giving the
 ## What is included
 
 - Raw data: every BrainVision recording and BIDS sidecar in the source revision, copied without changes to the signals.
-- `derivatives/eeglab_preproc`: the authors' EEGLAB files for 4 of the 74 participants only. This is preprocessed data: 1 Hz high-pass, Zapline-plus line-noise removal, artifact subspace reconstruction, and common-average reference. Files named `preica` precede ICA component removal and files named `icrm` follow it. Participant labels have three digits here and two digits in the raw data, so `sub-001` is `sub-01`.
+- `derivatives/eeglab_preproc`: the authors' EEGLAB files for 4 of the 74 participants only. This is preprocessed data: 1 Hz high-pass, Zapline-plus line-noise removal, artifact subspace reconstruction, and common-average reference. Files named `preica` precede ICA component removal and files named `icrm` follow it. Participant labels have three digits here and two digits in the raw data, so `sub-001` is `sub-01`. A local folder path stored in the `.set` files was replaced with a neutral placeholder; signals and all other fields are unchanged.
 - `derivatives/neuralreport`: an automated check of recording durations, sampling rates and channels. It includes no evoked, encoding or decoding analysis.
 - `dataset_api.py` and `croissant.json`: the authors' loader and metadata, unchanged. Both describe the complete source release. The loader reads the NumPy tensors (`.npy`) from a local folder, and those tensors are not in this repository.
 

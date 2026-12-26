@@ -3,6 +3,7 @@
 	- Replaced the inaccurate "IRB exempt" statement with the approval and consent statement published by the authors.
 	- Pinned the source revision in SourceDatasets and rewrote the README with scope, conditions, setup and known data limitations.
 	- Removed a placeholder code link and a relative file link from derivatives/eeglab_preproc/dataset_description.json.
+	- Replaced a local folder path stored inside the 62 EEGLAB .set files; signals and other fields are unchanged.
 	- Installed the full CC BY-NC 4.0 legal text as LICENSE.
 1.0.0	2026-12-17
 	- Initial import from the Hugging Face dataset L-FAME-Dataset-Benchmark/L-FAME.
