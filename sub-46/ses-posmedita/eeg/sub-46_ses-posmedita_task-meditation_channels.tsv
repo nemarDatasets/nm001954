@@ -6,9 +6,9 @@ F4	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 C3	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 C4	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 P3	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-P4	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-O1	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-O2	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+P4	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	bad	Constant value throughout the recording
+O1	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	bad	Constant value throughout the recording
+O2	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	bad	Constant value throughout the recording
 F7	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 F8	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 T7	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
@@ -43,8 +43,8 @@ FC3	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 FC4	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 CP3	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 CP4	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-PO3	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-PO4	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+PO3	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	bad	Constant value throughout the recording
+PO4	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	bad	Constant value throughout the recording
 F5	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 F6	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 C5	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
@@ -58,8 +58,8 @@ FT8	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 TP9	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 TP10	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 PO7	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-PO8	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-PO9	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-PO10	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+PO8	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	bad	Constant value throughout the recording
+PO9	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	bad	Constant value throughout the recording
+PO10	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	bad	Constant value throughout the recording
 CPz	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 POz	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a

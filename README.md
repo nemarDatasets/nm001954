@@ -14,7 +14,7 @@ CC BY-NC 4.0, as stated by the source dataset. The full text is in `LICENSE`. Th
 
 ## Ethics
 
-The paper and the dataset card give the same ethics statement.
+The dataset card and the paper report the same approval and consent statement.
 
 > "All experimental procedures were approved by the Institutional Review Board (IRB) of Michigan State University. All participants provided written informed consent prior to the commencement of the study."
 
@@ -56,17 +56,17 @@ The experimenter marked each block onset with a keyboard marker after giving the
 
 ## What is included
 
-- Raw data: every BrainVision recording and BIDS sidecar in the source revision, copied without changes to the signals.
-- `derivatives/eeglab_preproc`: 39 pre-ICA `.set` files with 39 companion `.fdt` files and 23 post-ICA `.set` files with embedded samples. All have 65 channels at 250 Hz, including FCz in the common average. The authors applied a 1 Hz high-pass filter, Zapline-plus line-noise removal, artifact subspace reconstruction and common-average referencing. Files named `preica` precede ICA component removal and files named `icrm` follow it. The derivative folders use the same two-digit participant labels as the raw data. The original filenames retain the authors’ three-digit padding because each pre-ICA header refers to its companion file by name. A local folder path stored in the `.set` files was replaced with a neutral placeholder; signals and all other fields are unchanged.
+- Raw data: all 118 BrainVision recordings and their BIDS sidecars from the pinned revision. Signal samples are unchanged. The channel quality flags differ as described below.
+- `derivatives/eeglab_preproc`: 39 pre-ICA `.set` files with 39 companion `.fdt` files and 23 post-ICA `.set` files with embedded samples. All have 65 channels at 250 Hz, including FCz in the common average. The authors applied a 1 Hz high-pass filter, Zapline-plus line-noise removal, artifact subspace reconstruction and common-average referencing. Files named `preica` precede ICA component removal and files named `icrm` follow it. The derivative folders use the same two-digit participant labels as the raw data. The original filenames retain the authors’ three-digit padding because each pre-ICA header refers to its companion file by name. The converted files replace a local folder path with a neutral placeholder and omit the MATLAB file creation timestamps. The signal samples are unchanged.
 - `derivatives/neuralreport`: an automated check of recording durations, sampling rates and channels. It includes no evoked, encoding or decoding analysis.
 - `dataset_api.py` and `croissant.json`: the authors' loader and metadata, unchanged. The loader reads the NumPy tensors (`.npy`) from a local folder, and those tensors are not in this repository.
 
 The EEGLAB subset includes all available files for three participants and part of a fourth. For the fourth, the baseline silent meditation block lacks both processing stages here. The source revision provides the pre-ICA pair and post-ICA file for that block. Across the full cohort, 707 `.set` and 261 `.fdt` files remain upstream, including all EEGLAB files for 70 participants. These omissions affect only the derivative subset. The raw recordings cover all 74 participants.
 
-The two NumPy collections, questionnaire workbook, study design image and additional Python loader (`lfame.py`) remain at the source.
+The two NumPy collections (1,178 arrays), ASR summary (`preprocessing_asr_summary.csv`), questionnaire workbook, study design image and additional Python loader (`lfame.py`) remain at the source.
 
 ## Known data limitations
 
 - `sub-43`, `ses-posmedita`: no `restOE` marker, so four blocks are annotated.
 - The last block (`slMedita`) ends with the recording before its planned 480 s in `sub-36`, `ses-posmedita` (441.7 s) and `sub-63`, `ses-premedita` (479.4 s).
-- Some channels are constant for the whole recording although `*_channels.tsv` marks them `good`, as in the source: C4 in `sub-21`, `ses-posmedita`; C4 in `sub-48`, `ses-premedita`; and P4, O1, O2, PO3, PO4, PO8, PO9 and PO10 in `sub-46`, `ses-posmedita`.
+- Ten channels have a constant value across every sample of a recording. The corresponding `*_channels.tsv` files mark them as `bad` here. The source labels them `good`. The affected channels are C4 in `sub-21`, `ses-posmedita`; C4 in `sub-48`, `ses-premedita`; and P4, O1, O2, PO3, PO4, PO8, PO9 and PO10 in `sub-46`, `ses-posmedita`.
