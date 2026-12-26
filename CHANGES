@@ -1,3 +1,5 @@
+1.1.4	2026-12-26
+  - Restored the full dataset title from the pinned source in the README, metadata and NeuralReport. Linked the ethics statement to that revision.
 1.1.3	2026-12-26
   - Flagged ten constant channels across three recordings in the channel tables and described the differences from the source.
   - Removed file creation timestamps from 62 MATLAB headers without changing the EEGLAB payloads.
