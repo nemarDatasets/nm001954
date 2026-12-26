@@ -1,6 +1,6 @@
 # L-FAME: Longitudinal Focused Attention Meditation EEG Benchmark
 
-Raw 64-channel scalp EEG from 74 healthy adults, recorded before and after six weeks of focused attention meditation training. All 74 participants have a pre-training recording and 44 returned for a post-training recording, giving 118 continuous recordings (59.49 hours). The accompanying EEGLAB derivatives cover a subset of four participants.
+Raw 64-channel scalp EEG from 74 healthy adults, recorded before and after six weeks of focused attention meditation training. All 74 participants have a pre-training recording and 44 returned for a post-training recording, giving 118 continuous recordings (59.49 hours). The accompanying EEGLAB derivatives cover 4 of 74 participants.
 
 ## Source
 
@@ -57,7 +57,7 @@ The experimenter marked each block onset with a keyboard marker after giving the
 ## What is included
 
 - Raw data: every BrainVision recording and BIDS sidecar in the source revision, copied without changes to the signals.
-- `derivatives/eeglab_preproc`: 39 pre-ICA `.set` files with 39 companion `.fdt` files and 23 post-ICA `.set` files with embedded samples. All have 65 channels at 250 Hz, including FCz in the common average. The authors applied a 1 Hz high-pass filter, Zapline-plus line-noise removal, artifact subspace reconstruction and common-average referencing. Files named `preica` precede ICA component removal and files named `icrm` follow it. The authors use three-digit labels in the derivatives and two-digit labels in the raw data. A local folder path stored in the `.set` files was replaced with a neutral placeholder; signals and all other fields are unchanged.
+- `derivatives/eeglab_preproc`: 39 pre-ICA `.set` files with 39 companion `.fdt` files and 23 post-ICA `.set` files with embedded samples. All have 65 channels at 250 Hz, including FCz in the common average. The authors applied a 1 Hz high-pass filter, Zapline-plus line-noise removal, artifact subspace reconstruction and common-average referencing. Files named `preica` precede ICA component removal and files named `icrm` follow it. The derivative folders use the same two-digit participant labels as the raw data. The original filenames retain the authors’ three-digit padding because each pre-ICA header refers to its companion file by name. A local folder path stored in the `.set` files was replaced with a neutral placeholder; signals and all other fields are unchanged.
 - `derivatives/neuralreport`: an automated check of recording durations, sampling rates and channels. It includes no evoked, encoding or decoding analysis.
 - `dataset_api.py` and `croissant.json`: the authors' loader and metadata, unchanged. The loader reads the NumPy tensors (`.npy`) from a local folder, and those tensors are not in this repository.
 

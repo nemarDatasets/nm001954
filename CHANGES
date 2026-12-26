@@ -1,3 +1,5 @@
+1.1.2	2026-12-26
+	- Aligned the four EEGLAB participant directories with the raw subject labels. Preserved the original filenames and file contents so the pre-ICA headers still resolve their signal files.
 1.1.1	2026-12-26
 	- Documented the partial EEGLAB subset, companion files, channel count and sampling rate separately from the complete raw cohort.
 	- Clarified marker indexing, source usage terms and omitted materials. Refreshed NeuralReport for all 118 raw recordings.
