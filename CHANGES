@@ -1,18 +1,18 @@
 1.1.3	2026-12-26
-	- Flagged ten constant channels across three recordings in the channel tables and described the differences from the source.
-	- Removed file creation timestamps from 62 MATLAB headers without changing the EEGLAB payloads.
-	- Clarified the omitted NumPy and ASR files and refreshed NeuralReport.
+  - Flagged ten constant channels across three recordings in the channel tables and described the differences from the source.
+  - Removed file creation timestamps from 62 MATLAB headers without changing the EEGLAB payloads.
+  - Clarified the omitted NumPy and ASR files and refreshed NeuralReport.
 1.1.2	2026-12-26
-	- Aligned the four EEGLAB participant directories with the raw subject labels. Preserved the original filenames and file contents so the pre-ICA headers still resolve their signal files.
+  - Aligned the four EEGLAB participant directories with the raw subject labels. Preserved the original filenames and file contents so the pre-ICA headers still resolve their signal files.
 1.1.1	2026-12-26
-	- Documented the partial EEGLAB subset, companion files, channel count and sampling rate separately from the complete raw cohort.
-	- Clarified marker indexing, source usage terms and omitted materials. Refreshed NeuralReport for all 118 raw recordings.
+  - Documented the partial EEGLAB subset, companion files, channel count and sampling rate separately from the complete raw cohort.
+  - Clarified marker indexing, source usage terms and omitted materials. Refreshed NeuralReport for all 118 raw recordings.
 1.1.0	2026-12-26
-	- Added the raw BrainVision recordings of all 74 participants (118 recordings), with their sidecars, scans files, participants.tsv and participants.json.
-	- Replaced the inaccurate "IRB exempt" statement with the approval and consent statement published by the authors.
-	- Pinned the source revision in SourceDatasets and rewrote the README with scope, conditions, setup and known data limitations.
-	- Removed a placeholder code link and a relative file link from derivatives/eeglab_preproc/dataset_description.json.
-	- Replaced a local folder path stored inside the 62 EEGLAB .set files; signals and other fields are unchanged.
-	- Installed the full CC BY-NC 4.0 legal text as LICENSE.
+  - Added the raw BrainVision recordings of all 74 participants (118 recordings), with their sidecars, scans files, participants.tsv and participants.json.
+  - Replaced the inaccurate "IRB exempt" statement with the approval and consent statement published by the authors.
+  - Pinned the source revision in SourceDatasets and rewrote the README with scope, conditions, setup and known data limitations.
+  - Removed a placeholder code link and a relative file link from derivatives/eeglab_preproc/dataset_description.json.
+  - Replaced a local folder path stored inside the 62 EEGLAB .set files; signals and other fields are unchanged.
+  - Installed the full CC BY-NC 4.0 legal text as LICENSE.
 1.0.0	2026-12-17
-	- Initial import from the Hugging Face dataset L-FAME-Dataset-Benchmark/L-FAME.
+  - Initial import from the Hugging Face dataset L-FAME-Dataset-Benchmark/L-FAME.
