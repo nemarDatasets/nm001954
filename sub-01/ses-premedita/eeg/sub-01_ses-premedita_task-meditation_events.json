@@ -1,0 +1,37 @@
+{
+    "onset": {
+        "Description": "Onset of the task block in seconds from the first data sample.",
+        "Units": "s"
+    },
+    "duration": {
+        "Description": "Block length prescribed by the protocol (restOE 120 s, restCE01 240 s, Medita 480 s, restCE02 240 s, slMedita 480 s). If the recording ended before the end of a block, the duration is truncated at the last data sample.",
+        "Units": "s"
+    },
+    "trial_type": {
+        "Description": "Task block.",
+        "Levels": {
+            "restOE": "Eyes-open rest, 2 min. Instruction: eyes open, relaxed.",
+            "restCE01": "Eyes-closed rest before meditation, 4 min. Instruction: 'Close your eyes and let your mind wander'.",
+            "Medita": "Active (overt) meditation, 8 min: group-specific practice (HK: Hare Krishna mantra, SA: SA-TA-NA-MA mantra, BF: breath focus).",
+            "restCE02": "Eyes-closed rest after active meditation, 4 min. Same instruction as restCE01.",
+            "slMedita": "Silent (covert) meditation, 8 min: group-specific practice, eyes closed, no movement."
+        }
+    },
+    "value": {
+        "Description": "Event code written to the BrainVision marker file (*_eeg.vmrk, 'S  <code>').",
+        "Levels": {
+            "1": "Medita",
+            "2": "restCE01",
+            "3": "restCE02",
+            "4": "restOE",
+            "5": "slMedita"
+        }
+    },
+    "sample": {
+        "Description": "Onset in samples from the first data sample (0-based); equals onset x SamplingFrequency. The *_eeg.vmrk marker position is sample + 1 (1-based)."
+    },
+    "StimulusPresentation": {
+        "OperatingSystem": "Windows",
+        "SoftwareName": "mbtStreamer (mBrainTrain), 'Keyboard Markers' LSL stream"
+    }
+}

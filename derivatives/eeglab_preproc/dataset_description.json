@@ -1,20 +1,18 @@
 {
-    "Name": "Longitudinal Meditation Benchmark - EEGLAB Preprocessed",
-    "BIDSVersion": "1.9.0",
-    "DatasetType": "derivative",
-    "GeneratedBy": [
-        {
-            "Name": "Custom EEGLAB Preprocessing Pipeline",
-            "Version": "1.0",
-            "Description": "Pipeline includes Zapline for line noise removal, 1Hz high-pass filtering, Artifact Subspace Reconstruction (ASR), and Independent Component Analysis (ICA) for eye/muscle artifact rejection.",
-            "CodeURL": "https://github.com/"
-        }
-    ],
-    "SourceDatasets": [
-        {
-            "URL": "file://../../",
-            "Version": "1.0",
-            "Description": "The raw BIDS dataset located in the parent directory."
-        }
-    ]
+  "Name": "Longitudinal Meditation Benchmark - EEGLAB Preprocessed",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "Custom EEGLAB Preprocessing Pipeline",
+      "Version": "1.0",
+      "Description": "Pipeline includes Zapline for line noise removal, 1Hz high-pass filtering, Artifact Subspace Reconstruction (ASR), and Independent Component Analysis (ICA) for eye/muscle artifact rejection."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://huggingface.co/datasets/L-FAME-Dataset-Benchmark/L-FAME",
+      "Version": "09d836c4417025c55e9c7d382d600357516ba997"
+    }
+  ]
 }

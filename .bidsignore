@@ -1,10 +1,5 @@
 croissant.json
-questionnaire_summary.xlsx
 dataset_api.py
-lfame.py
-figures
-code/
-sourcedata/
 derivatives/
 .nemar/
 .github/
