@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "L-FAME: Longitudinal Focused Attention Meditation EEG Benchmark",
-  "description": "L-FAME is a longitudinal EEG benchmark of focused attention meditation, containing raw 64-channel scalp EEG from 74 healthy adults recorded before and after six weeks of meditation training. Participants were assigned to breath focus or one of two mantra practice groups, and 44 returned for a post-training session, giving 118 continuous recordings (about 59.5 hours). Each recording contains eyes-open rest, eyes-closed rest, and active and silent meditation blocks. A subset of EEGLAB preprocessed derivatives is included.",
-  "methods_description": "EEG was recorded with an mBrainTrain Smarting PRO X amplifier and a 64-channel EASYCAP cap at 250 Hz (reference FCz, ground Fpz). Each session was one continuous recording with five blocks in fixed order: eyes-open rest, eyes-closed rest, meditation, eyes-closed rest, and silent meditation. Block onsets were marked by the experimenter with keyboard markers. Derivatives were produced with a 1 Hz high-pass filter, Zapline-plus line-noise removal, artifact subspace reconstruction, common-average referencing, and ICA.",
+  "description": "L-FAME is a longitudinal EEG benchmark of focused attention meditation. It contains raw 64-channel scalp EEG from 74 healthy adults recorded before and after six weeks of meditation training, with 44 participants returning for the post-training session. This gives 118 continuous recordings (about 59.5 hours). Each recording includes eyes-open rest, eyes-closed rest and active and silent meditation blocks. A subset of preprocessed EEGLAB derivatives is also provided.",
+  "methods_description": "EEG was recorded with an mBrainTrain Smarting PRO X amplifier and a 64-channel EASYCAP cap at 250 Hz, with FCz as reference and Fpz as ground. Each session was one continuous recording with five blocks in a fixed order: eyes-open rest, eyes-closed rest with mind wandering, active meditation, eyes-closed rest, and silent meditation. The experimenter marked each block onset with a keyboard marker. Participants were assigned to a breath focus, Hare Krishna mantra, or SA-TA-NA-MA mantra group and practiced at home for six weeks. The EEGLAB derivatives were produced with a 1 Hz high-pass filter, Zapline-plus line-noise removal, artifact subspace reconstruction, common-average referencing and ICA.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -73,5 +73,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "67c46779e19763ac7a8758c8c5bd2d5f27270f64d2528ca70a595360696a3961"
+  "source_hash": "018833e3268a69335a1c72b3ab15f2821bf68acc861ab586da3978bdd1b50e7b"
 }
