@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "L-FAME: Longitudinal Focused Attention Meditation EEG Benchmark",
+  "description": "L-FAME is a longitudinal EEG benchmark of focused attention meditation. It contains raw 64-channel scalp EEG from 74 healthy adults recorded before training, with 44 of them recorded again after six weeks of home practice, for 118 continuous recordings (59.5 hours). Each recording includes eyes-open rest, eyes-closed rest and active and silent meditation blocks. Participants were split across breath-focus, Hare Krishna mantra and SA-TA-NA-MA mantra practice groups.",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Angqi Li": {},
     "Ab Basit Rafi Syed": {},
@@ -9,34 +13,6 @@
     "Barry H. Cohen": {},
     "Saiprasad Ravishankar": {}
   },
-  "title": "L-FAME: Longitudinal Focused Attention Meditation EEG Benchmark",
-  "license": "CC-BY-NC-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "related_identifiers": [
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001954",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001954",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "sizes": [
-    "1.18 GB (102 files)"
-  ],
-  "formats": [
-    ".fdt",
-    ".html",
-    ".json",
-    ".md",
-    ".py",
-    ".set"
-  ],
-  "description": "L-FAME (Longitudinal Focused Attention Meditation EEG) is a longitudinal EEG dataset and benchmark for focused attention meditation. It contains EEG recordings collected across meditation training sessions, supporting research on meditation-related neural changes, resting-state activity, and brain-computer interface applications. The dataset is released in BIDS format (EEGLAB .set/.fdt files). The study was reviewed by the Institutional Review Board of Michigan State University and deemed exempt.",
   "keywords": [
     {
       "term": "EEG"
@@ -50,7 +26,7 @@
       "term": "focused attention meditation"
     },
     {
-      "term": "longitudinal study"
+      "term": "longitudinal"
     },
     {
       "term": "resting state"
@@ -59,5 +35,43 @@
       "term": "brain-computer interface"
     }
   ],
-  "source_hash": "f0e9e3304cb1f879b55d1cef3ca4cc1ce5519d075f3786d0ab32ee0e92fba09f"
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001954",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001954",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.48550/arXiv.2605.22893",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "sizes": [
+    "13.95 GB (220 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".fdt",
+    ".html",
+    ".json",
+    ".md",
+    ".py",
+    ".set",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "methods_description": "EEG was recorded with an mBrainTrain Smarting PRO X amplifier and a 64-channel EASYCAP cap at 250 Hz, with reference FCz and ground Fpz. Each session was one continuous recording with five blocks in fixed order: eyes-open rest, eyes-closed mind-wandering rest, meditation, eyes-closed rest and silent meditation. The experimenter marked each block onset with a keyboard marker. Electrode positions are template positions (standard_1005).",
+  "source_hash": "4ac72055f2d91101f94825d1d11fdd1f79ef6aa67b5e12d63f94f78680933d74"
 }
