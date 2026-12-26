@@ -1,3 +1,6 @@
+1.1.1	2026-12-26
+	- Documented the partial EEGLAB subset, companion files, channel count and sampling rate separately from the complete raw cohort.
+	- Clarified marker indexing, source usage terms and omitted materials. Refreshed NeuralReport for all 118 raw recordings.
 1.1.0	2026-12-26
 	- Added the raw BrainVision recordings of all 74 participants (118 recordings), with their sidecars, scans files, participants.tsv and participants.json.
 	- Replaced the inaccurate "IRB exempt" statement with the approval and consent statement published by the authors.

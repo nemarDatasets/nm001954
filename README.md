@@ -1,6 +1,6 @@
 # L-FAME: Longitudinal Focused Attention Meditation EEG Benchmark
 
-Raw 64-channel scalp EEG from 74 healthy adults, recorded before and after six weeks of focused attention meditation training. All 74 participants have a pre-training recording and 44 returned for a post-training recording, giving 118 continuous recordings (59.5 hours).
+Raw 64-channel scalp EEG from 74 healthy adults, recorded before and after six weeks of focused attention meditation training. All 74 participants have a pre-training recording and 44 returned for a post-training recording, giving 118 continuous recordings (59.49 hours). The accompanying EEGLAB derivatives cover a subset of four participants.
 
 ## Source
 
@@ -10,11 +10,13 @@ Raw 64-channel scalp EEG from 74 healthy adults, recorded before and after six w
 
 ## License
 
-CC BY-NC 4.0, as stated by the source dataset. The full text is in `LICENSE`.
+CC BY-NC 4.0, as stated by the source dataset. The full text is in `LICENSE`. The authors require attribution and noncommercial use. Their dataset card also requires users to refrain from re-identification and comply with applicable data protection laws.
 
 ## Ethics
 
-The authors state: "All experimental procedures were approved by the Institutional Review Board (IRB) of Michigan State University. All participants provided written informed consent prior to the commencement of the study."
+The paper and the dataset card give the same ethics statement.
+
+> "All experimental procedures were approved by the Institutional Review Board (IRB) of Michigan State University. All participants provided written informed consent prior to the commencement of the study."
 
 ## Participants
 
@@ -34,7 +36,7 @@ There are 46 female and 28 male participants. Handedness is missing for one part
 - `ses-premedita`: baseline recording before the training period.
 - `ses-posmedita`: follow-up recording after six weeks of home practice.
 
-Each session is one continuous recording, `task-meditation`, with five blocks in a fixed order. Block onsets are in `*_events.tsv`.
+Each session is one continuous recording, `task-meditation`, with five blocks in a fixed order. The 118 event tables contain 589 block onsets. The `sample` column counts from zero, so it is one less than the corresponding BrainVision marker position.
 
 | Order | `trial_type` | `value` | Planned duration | Condition |
 |---|---|---|---|---|
@@ -55,11 +57,13 @@ The experimenter marked each block onset with a keyboard marker after giving the
 ## What is included
 
 - Raw data: every BrainVision recording and BIDS sidecar in the source revision, copied without changes to the signals.
-- `derivatives/eeglab_preproc`: the authors' EEGLAB files for 4 of the 74 participants only. This is preprocessed data: 1 Hz high-pass, Zapline-plus line-noise removal, artifact subspace reconstruction, and common-average reference. Files named `preica` precede ICA component removal and files named `icrm` follow it. Participant labels have three digits here and two digits in the raw data, so `sub-001` is `sub-01`. A local folder path stored in the `.set` files was replaced with a neutral placeholder; signals and all other fields are unchanged.
+- `derivatives/eeglab_preproc`: 39 pre-ICA `.set` files with 39 companion `.fdt` files and 23 post-ICA `.set` files with embedded samples. All have 65 channels at 250 Hz, including FCz in the common average. The authors applied a 1 Hz high-pass filter, Zapline-plus line-noise removal, artifact subspace reconstruction and common-average referencing. Files named `preica` precede ICA component removal and files named `icrm` follow it. The authors use three-digit labels in the derivatives and two-digit labels in the raw data. A local folder path stored in the `.set` files was replaced with a neutral placeholder; signals and all other fields are unchanged.
 - `derivatives/neuralreport`: an automated check of recording durations, sampling rates and channels. It includes no evoked, encoding or decoding analysis.
-- `dataset_api.py` and `croissant.json`: the authors' loader and metadata, unchanged. Both describe the complete source release. The loader reads the NumPy tensors (`.npy`) from a local folder, and those tensors are not in this repository.
+- `dataset_api.py` and `croissant.json`: the authors' loader and metadata, unchanged. The loader reads the NumPy tensors (`.npy`) from a local folder, and those tensors are not in this repository.
 
-Not included: the EEGLAB files for the other 70 participants, both NumPy tensor tiers, and the questionnaire workbook (PSS, FFMQ-SF, MAIA-2). They are available from the source dataset.
+The EEGLAB subset includes all available files for three participants and part of a fourth. For the fourth, the baseline silent meditation block lacks both processing stages here. The source revision provides the pre-ICA pair and post-ICA file for that block. Across the full cohort, 707 `.set` and 261 `.fdt` files remain upstream, including all EEGLAB files for 70 participants. These omissions affect only the derivative subset. The raw recordings cover all 74 participants.
+
+The two NumPy collections, questionnaire workbook, study design image and additional Python loader (`lfame.py`) remain at the source.
 
 ## Known data limitations
 
