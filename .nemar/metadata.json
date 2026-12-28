@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "L-FAME: Longitudinal Focused Attention Meditation EEG Dataset and Benchmark",
-  "description": "L-FAME is a longitudinal EEG dataset of 74 healthy adults recorded with 64-channel scalp EEG before and after six weeks of focused attention meditation training. Participants practiced breath focus or one of two mantra meditations. Of the 74, 44 returned for a post-training session, giving 118 continuous recordings (59.49 hours) covering eyes-open rest, eyes-closed rest, and active and silent meditation blocks. EEGLAB-preprocessed derivatives are provided for a subset of participants.",
-  "methods_description": "EEG was recorded with an mBrainTrain Smarting PRO X amplifier and a 64-channel EASYCAP cap at 250 Hz, with reference FCz and ground Fpz. Each session was one continuous recording with five blocks in fixed order: eyes-open rest, eyes-closed rest with mind wandering, meditation, eyes-closed rest, and silent meditation. The experimenter marked block onsets with keyboard markers. Derivatives were produced with a 1 Hz high-pass filter, Zapline-plus, artifact subspace reconstruction, common-average referencing and ICA.",
+  "description": "L-FAME is a longitudinal EEG dataset of 74 healthy adults recorded with 64-channel scalp EEG before and after six weeks of focused attention meditation training. It comprises 118 continuous recordings (about 59.5 hours) across eyes-open rest, eyes-closed rest, and active and silent meditation blocks, for three practice groups (breath focus and two mantra practices). Partial EEGLAB preprocessed derivatives are included to support benchmarking of meditation-related EEG analysis.",
+  "methods_description": "EEG was recorded with an mBrainTrain Smarting PRO X amplifier and a 64-channel EASYCAP cap at 250 Hz (reference FCz, ground Fpz). Each session was one continuous recording with five blocks in fixed order (eyes-open rest, eyes-closed rest, meditation, eyes-closed rest, silent meditation), marked by keyboard markers. Derivatives were high-pass filtered at 1 Hz, with Zapline-plus line-noise removal, artifact subspace reconstruction and common-average referencing, with and without ICA component removal.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -59,7 +59,7 @@
     "eeg"
   ],
   "sizes": [
-    "14.42 GB (282 files)"
+    "13.95 GB (220 files)"
   ],
   "formats": [
     ".eeg",
@@ -73,5 +73,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "89dee5175b0832fb7e4d903ad48155ece1eb3177d34e7a56450a22da8fa242de"
+  "source_hash": "a8e3fded3551146165e19d99c8b8c11a3ec0baf128cc5cf39fae2b60a45de760"
 }
