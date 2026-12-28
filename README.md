@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001954-blue)](https://doi.org/10.82901/nemar.nm001954)
+
 # L-FAME: Longitudinal Focused Attention Meditation EEG Dataset and Benchmark
 
 Raw 64-channel scalp EEG from 74 healthy adults, recorded before and after six weeks of focused attention meditation training. All 74 participants have a pre-training recording and 44 returned for a post-training recording, giving 118 continuous recordings (59.49 hours). The accompanying EEGLAB derivatives cover 4 of 74 participants.
